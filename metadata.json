@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mawaddah",
+  "description": "A Shariah-compliant, privacy-first matrimonial and ta\u0027aruf platform for Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
