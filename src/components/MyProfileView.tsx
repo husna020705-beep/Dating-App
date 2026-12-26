@@ -11,6 +11,7 @@ import {
   MapPin,
   RotateCcw,
   Save,
+  Scale,
   Shield,
   ShieldCheck,
   Star,
@@ -780,6 +781,13 @@ export function MyProfileView({
                     <span>(because Show_Location is Off)</span>
                   )}
                 </div>
+
+                <p className="flex items-start gap-1.5 text-[11px] leading-relaxed text-[#5E5058]">
+                  <Scale className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#AD873E]" />
+                  <span>
+                    Rates are set by each state&apos;s Islamic religious department, may differ across states, and can change according to current regulations. Please verify the latest rate with your local PAID or SPPIM.
+                  </span>
+                </p>
               </div>
             )}
 
